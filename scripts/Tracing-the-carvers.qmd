@@ -83,10 +83,10 @@ The data used in this script comes from two shapefiles. `AspebergetFigures.shp` 
 #| warning: false
 
 # Import shape file with figures information
-AspebergetFigures <- st_drop_geometry(st_read(here("data/shp/RockArtShp.gpkg"), layer = "AspebergetFigures"))
+AspebergetFigures <- st_drop_geometry(st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "AspebergetFigures"))
 
 # Import metadata for Bohuslan ships
-BohuslanShips <- st_drop_geometry(st_read(here("data/shp/RockArtShp.gpkg"), layer = "BohuslanShips"))
+BohuslanShips <- st_drop_geometry(st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "BohuslanShips"))
 ```
 
 ## Partial figures analysis

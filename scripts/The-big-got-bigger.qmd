@@ -93,7 +93,7 @@ The data used in this script comes from two shapefiles. `BohuslanPanels.shp` con
 #| warning: false
 
 # Load Western Bohuslän panels 
-bohuslan_panels_wide <- st_read(here("data/shp/RockArtShp.gpkg"), layer = "BohuslanPanels") %>% 
+bohuslan_panels_wide <- st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "BohuslanPanels") %>% 
     # remove geometry for manipulation
     st_drop_geometry()
     
@@ -106,7 +106,7 @@ bohuslan_panels_long <- bohuslan_panels_wide %>%
     uncount(Count) 
 
 # Load Aspeberget figures 
-aspe_figures_long <- st_read(here("data/shp/RockArtShp.gpkg"), layer = "AspebergetFigures") %>% 
+aspe_figures_long <- st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "AspebergetFigures") %>% 
     # remove geometry for manipulation
     st_drop_geometry()  %>% 
     rename("Update" = Update_) %>%
@@ -699,7 +699,7 @@ Analysis of the spatial distribution of panels using the Inhomogeneous Pair Corr
 #| warning: false
 
 # Create ppp from shapefile
-shp <- st_read(here("data/shp/BohuslanPanels.shp")) 
+shp <- st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "BohuslanPanels") 
 panels_ppp <- as.ppp(st_coordinates(shp), st_bbox(shp))
 marks(panels_ppp) <- shp$Diversity
 

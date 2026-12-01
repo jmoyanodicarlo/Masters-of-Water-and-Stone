@@ -94,7 +94,7 @@ The data used in this script comes from a shape file and a csv file stored in /d
 #| warning: false
 
 # Import datasets
-AspebergetFigures <- st_read(here("data/shp/RockArtShp.gpkg"), layer = "AspebergetFigures") %>%
+AspebergetFigures <- st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "AspebergetFigures") %>%
     st_drop_geometry() %>%
     rename("Update" = Update_) 
 

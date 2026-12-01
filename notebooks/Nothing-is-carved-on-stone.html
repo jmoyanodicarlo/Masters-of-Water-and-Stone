@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Julián Moyano Di Carlo">
-<meta name="dcterms.date" content="2026-11-24">
+<meta name="dcterms.date" content="2026-12-01">
 
 <title>Nothing is carved on stone</title>
 <style>
@@ -2261,7 +2261,7 @@ font-family: inherit;
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">November 24, 2026</p>
+        <p class="date">December 1, 2026</p>
       </div>
     </div>
     
@@ -2384,13 +2384,12 @@ Warning
 <p>The data used in this script comes from a shape file and a csv file stored in /data. <code>AspebergetMotifs.shp</code> is a multipolygon feature containing every figure at Aspeberget annotated with information on type, size, depth, chronology, etc. <code>SuperimpositionsAspe.csv</code> indicates the stratigraphic relationship between superimposed figures.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Import datasets</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>AspebergetFigures <span class="ot">&lt;-</span> <span class="fu">st_read</span>(<span class="fu">here</span>(<span class="st">&quot;data/shp/RockArtShp.gpkg&quot;</span>), <span class="at">layer =</span> <span class="st">&quot;AspebergetFigures&quot;</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>AspebergetFigures <span class="ot">&lt;-</span> <span class="fu">st_read</span>(<span class="fu">here</span>(<span class="st">&quot;data/gpkg/RockArtShp.gpkg&quot;</span>), <span class="at">layer =</span> <span class="st">&quot;AspebergetFigures&quot;</span>) <span class="sc">%&gt;%</span></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="fu">st_drop_geometry</span>() <span class="sc">%&gt;%</span></span>
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>    <span class="fu">rename</span>(<span class="st">&quot;Update&quot;</span> <span class="ot">=</span> Update_) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Reading layer `AspebergetFigures&#39; from data source 
-  `C:\Users\ArkLab 2\Downloads\Masters-of-water-and-stone\data\shp\RockArtShp.gpkg&#39; 
-  using driver `GPKG&#39;
+  `D:\Masters-of-water-and-stone\data\gpkg\RockArtShp.gpkg&#39; using driver `GPKG&#39;
 Simple feature collection with 1235 features and 21 fields
 Geometry type: MULTIPOLYGON
 Dimension:     XYZM

@@ -87,7 +87,7 @@ The data used in this script come from two shapefiles and three CSV files. `Bohu
 #| warning: false
 
 # Load Aspeberget's figures 
-aspe_figures <- st_read(here("data/shp/RockArtShp.gpkg"), layer = "AspebergetFigures")
+aspe_figures <- st_read(here("data/gpkg/RockArtShp.gpkg"), layer = "AspebergetFigures")
 
 # Tidy format for aspe_figures
 aspe_long <- aspe_figures %>% 
